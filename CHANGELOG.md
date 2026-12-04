@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## UNRELEASED
+
+- Disable errorprone warnings MissingCasesInEnumSwitch and OperatorPrecedence
+
 ## 4.2.0-2026.11.8
 
 - `uetlib-bom` updated to
