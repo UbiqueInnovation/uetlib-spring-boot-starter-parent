@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 4.2.0-2026.12.1
+
+- `uetlib-self-bom` updated to
+  `6.2.1`: [Changelog/6.2.1](https://github.com/UbiqueInnovation/uetlib-self-bom/blob/main/CHANGELOG.md#621) [Diff/6.2.0-6.2.1](https://github.com/UbiqueInnovation/uetlib-self-bom/compare/v6.2.0...v6.2.1)
+- Update `kotlin` to `2.5.0`.
+
 ## 4.2.0-2026.12.0
 
 - `uetlib-self-bom` updated to
