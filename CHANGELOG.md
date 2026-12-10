@@ -2,7 +2,7 @@
 
 ## UNRELEASED
 
-- Disable errorprone warnings MissingCasesInEnumSwitch and OperatorPrecedence
+- Disable errorprone warning MissingCasesInEnumSwitch
 
 ## 4.2.0-2026.12.1
 
