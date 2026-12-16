@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## UNRELEASED
+
+- Disable errorprone warning MissingCasesInEnumSwitch
+
 ## 4.2.0-2026.12.1
 
 - `uetlib-self-bom` updated to
