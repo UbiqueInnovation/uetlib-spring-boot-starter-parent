@@ -2,7 +2,13 @@
 
 ## UNRELEASED
 
-- Disable errorprone warning MissingCasesInEnumSwitch
+## 4.2.0-2026.12.2
+
+- `uetlib-self-bom` updated to
+  `6.3.0`: [Changelog/6.3.0](https://github.com/UbiqueInnovation/uetlib-self-bom/blob/main/CHANGELOG.md#630) [Diff/6.2.1-6.3.0](https://github.com/UbiqueInnovation/uetlib-self-bom/compare/v6.2.1...v6.3.0)
+- Disable Error Prone warning `MissingCasesInEnumSwitch`.
+- Remove the outdated `-Xannotation-default-target=param-property` flag from `kotlin-maven-plugin`; it is outdated with
+  Kotlin 2.5.
 
 ## 4.2.0-2026.12.1
 
